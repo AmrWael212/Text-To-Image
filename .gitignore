@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.h5
+*.joblib
+*.pkl
+.env
+.env.local
+HF_TOKEN
+OPENAI_API_KEY
